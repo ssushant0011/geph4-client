@@ -80,7 +80,7 @@ geph5-client = {version="0.2.36", features=["windivert"]}
 geph5-broker-protocol = "0.2"
 sillad = "0.2.1"
 # socks2http
-tokio = { version = "1.33.0", features = ["rt", "net", "io-util"] }
+tokio = { version = "1.43.1", features = ["rt", "net", "io-util"] }
 hyper = { version = "0.14.27", features = [
     "http1", 
     "client",
